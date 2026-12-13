@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "license": "MIT",
+  "reference_tools": "https://svgdesignfactory.com/tool-cricut-cut-simulator.html",
+  "kerf_study": "https://svgdesignfactory.com/blog-diode-co2-laser-kerf-speed-power-plywood-acrylic-study.html",
+  "standard_svg_canvas": {
+    "viewBox": "0 0 1024 1024",
+    "outline_text": true,
+    "inline_fill_attributes": true,
+    "forbid_tags": [
+      "text",
+      "image",
+      "filter",
+      "mask",
+      "clipPath"
+    ]
+  },
+  "machines": {
+    "cricut_maker_explore": {
+      "native_formats": [
+        "SVG",
+        "DXF"
+      ],
+      "max_mat_cut_inches": [
+        11.5,
+        23.5
+      ],
+      "min_safe_htv_line_width_mm": 1.2,
+      "min_safe_adhesive_vinyl_line_width_mm": 1.5
+    },
+    "silhouette_studio_basic": {
+      "native_formats": [
+        "DXF (AutoCAD R12)"
+      ],
+      "notes": "Free Silhouette Studio Basic Edition imports AutoCAD R12 .DXF at 1:1 scale without upgrading to Designer Edition."
+    },
+    "diode_laser_10w_20w": {
+      "typical_kerf_3mm_plywood_mm": [
+        0.08,
+        0.14
+      ],
+      "typical_kerf_3mm_acrylic_mm": [
+        0.1,
+        0.16
+      ],
+      "software": [
+        "LightBurn",
+        "xTool Creative Space"
+      ]
+    },
+    "co2_laser_40w_60w": {
+      "typical_kerf_3mm_plywood_mm": [
+        0.14,
+        0.22
+      ],
+      "typical_kerf_3mm_acrylic_mm": [
+        0.15,
+        0.25
+      ],
+      "software": [
+        "LightBurn",
+        "Glowforge App"
+      ]
+    }
+  }
+}
